@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: white;
+}
+
+header {
+    background: black;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: gold;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    text-align: center;
+}
+
+.hero-img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    opacity: 0.5;
+}
+
+.hero-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.hero-text h2 {
+    font-size: 40px;
+}
+
+.hero-text button {
+    background: gold;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Plans */
+.plans {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.plan {
+    background: #222;
+    display: inline-block;
+    margin: 15px;
+    padding: 20px;
+    border-radius: 10px;
+    width: 200px;
+}
+
+/* Join Form */
+.join {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.join-form {
+    max-width: 300px;
+    margin: auto;
+}
+
+.join-form input,
+.join-form select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.join-form button {
+    width: 100%;
+    padding: 10px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer {
+    background: black;
+    text-align: center;
+    padding: 15px;
+}
